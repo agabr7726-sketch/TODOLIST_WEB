@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>To Do List</h1>
+
+    <input type="number" id="id" placeholder="Enter ID"><br><br>
+
+    <input type="text" id="title" placeholder="Enter Title"><br><br>
+
+    <input type="text" id="description" placeholder="Enter Description"><br><br>
+
+    <input type="number" id="priority" placeholder="Enter Priority"><br><br>
+
+    <input type="text" id="dueDate" placeholder="Enter Due Date"><br><br>
+
+    <input type="text" id="status" placeholder="Enter Status"><br><br>
+
+
+    <button onclick="addTask()">Add Task</button>
+
+    <button onclick="searchTask()">Search</button>
+
+    <h2>Tasks</h2>
+
+    <div id="taskList"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
