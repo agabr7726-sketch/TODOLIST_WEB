@@ -4,35 +4,130 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+    <title>Professional Task Manager</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
 </head>
 
 <body>
 
-    <h1>To Do List</h1>
+    <div class="container">
 
-    <input type="number" id="id" placeholder="Enter ID"><br><br>
+        <header>
 
-    <input type="text" id="title" placeholder="Enter Title"><br><br>
+            <h1>======== Task List ========</h1>
 
-    <input type="text" id="description" placeholder="Enter Description"><br><br>
+            <p>
+                Manage and organize your daily tasks with ease.
+            </p>
 
-    <input type="number" id="priority" placeholder="Enter Priority"><br><br>
+        </header>
 
-    <input type="text" id="dueDate" placeholder="Enter Due Date"><br><br>
+        <div class="top-section">
 
-    <input type="text" id="status" placeholder="Enter Status"><br><br>
+            <!-- Add Task -->
 
+            <div class="card">
 
-    <button onclick="addTask()">Add Task</button>
+                <h2>1. Add a New Task</h2>
 
-    <button onclick="searchTask()">Search</button>
+                <label>Task Title</label>
 
-    <h2>Tasks</h2>
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter the task title here..."
+                >
 
-    <div id="taskList"></div>
+                <label>Priority (1 to 5)</label>
 
+                <input
+                    type="number"
+                    id="priority"
+                    min="1"
+                    max="5"
+                    placeholder="5 is the highest"
+                >
+
+                <label>Due Date</label>
+
+                <input
+                    type="date"
+                    id="dueDate"
+                >
+
+                <button onclick="addTask()">
+
+                    Add Task
+
+                </button>
+
+            </div>
+
+            <!-- Search -->
+
+            <div class="card">
+
+                <h2>Search & Filter Tools</h2>
+
+                <label>Display tasks sorted by:</label>
+
+                <select id="sort">
+
+                    <option>No Sorting</option>
+
+                    <option>Priority</option>
+
+                    <option>Due Date</option>
+
+                </select>
+
+                <label>Search for a task:</label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Type to search..."
+                >
+
+                <button onclick="searchTask()">
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="task-container">
+
+            <h2>
+
+                Current Task List
+
+            </h2>
+
+            <div id="taskList">
+
+                <p class="empty">
+
+                    No tasks available to display.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
 
     <script src="script.js"></script>
 
